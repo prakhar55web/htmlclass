@@ -1,0 +1,13 @@
+.box {
+  width: 400px;
+  background-color: yellow;
+  padding: 20px;
+  border: 25px solid blue;
+  margin: 30px;
+  text-align: center;
+}
+body {
+  background-image: url("https://abped-college-dashboard.s3.us-east-2.amazonaws.com/tted/college-backend/college/5cce1064-1250-4665-a632-1ed8edcaffa4.png");
+  height: 18px;
+  width: 19px;
+}

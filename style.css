@@ -1,0 +1,9 @@
+.college {
+  width: 400px;
+  background-color: cyan;
+  padding: 20px;
+  border-radius: 5%;
+  border: 25px solid cyan;
+  margin: 30px;
+  text-align: center;
+}
