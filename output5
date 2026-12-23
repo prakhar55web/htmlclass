@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 align="center">Hotel Room Booking Form</h1>
+    <center>
+      <form action="#">
+        <label for="fullname">Full Name:</label>
+        <input type="text" name="name" required />
+        <br /><br />
+        <label for="email">Email:</label>
+        <input type="email" name="email" required />
+        <br /><br />
+        <label for="phone">Phone:</label>
+        <input type="tel" name="phone" required />
+        <br /><br />
+        <label for="checkindate">Check-in Date:</label>
+        <input type="date" name="checkindate" required />
+        <br /><br />
+        <label for="checkoutdate">Check-out Date:</label>
+        <input type="date" name="checkoutdate" required />
+        <br /><br />
+        <label for="roomtype">Room Type:</label>
+        <select>
+          <option value="single">Single Room</option>
+          <option value="double">Double Room</option>
+          <option value="deluxe">Deluxe Room</option>
+          <option value="suite">Suite</option>
+        </select>
+        <br /><br />
+        <label for="guest">Number of Guests:</label>
+        <input
+          type="number"
+          name="guest"
+          min="1"
+          max="40"
+          required
+        /><br /><br />
+        <label for="request">Special Requests:</label><br />
+        <textarea name="request" rows="3" cols="30"></textarea>
+        <br /><br />
+        <input type="submit" value="Book Now" />
+        <input type="reset" value="Reset Form" />
+      </form>
+    </center>
+    <br /><br />
+    <hr />
+    <footer>
+      <h1>Name: Prakhar Singh</h1>
+      <h1>Admission No.: 2026B15310387</h1>
+    </footer>
+  </body>
+</html>
