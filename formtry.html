@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="formcss.css" />
+  </head>
+  <body>
+    <form class="signup-card">
+      <fieldset>
+        <legend>Create your account</legend>
+        EMAIL:
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="Enter your email."
+        />
+        <br /><br />
+        PASSWORD:
+        <input
+          type="password"
+          id="password"
+          name="password"
+          class="password-input"
+          required
+          placeholder="Enter your password."
+        /><br /><br />
+        CONFIRM PASSWORD:
+        <input
+          type="password"
+          id="password"
+          name="password"
+          class="confirm-password"
+          required
+          placeholder="Confirm your password."
+        /><br /><br />
+        <input type="submit" value="SEND OTP" class="otp-button" />
+      </fieldset>
+    </form>
+  </body>
+</html>

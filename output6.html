@@ -1,72 +1,36 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta charset="utf-8" />
+    <title>Product Page-Simple</title>
+    <link rel="stylesheet" href="style3.css" />
   </head>
   <body>
-    <h1 align="center">Student Registration Form</h1>
-    <hr />
-    <form method="post" action="submit.html">
-      <label for="name">Full Name:</label>
-      <input type="text" name="name" placeholder="Enter your full name" />
-      <br /><br />
-      <label for="email">Email:</label>
-      <input
-        type="email"
-        name="email"
-        placeholder="Enter valid email address"
-      />
-      <br /><br />
-      <label for="password">Password:</label>
-      <input
-        type="password"
-        name="password"
-        placeholder="Enter password"
-        required
-      />
-      <br /><br />
-      <label for="gender">Gender: </label>
-      <input type="radio" name="gender" value="male" required />Male
-      <input type="radio" name="gender" value="female" required />Female
-      <input type="radio" name="gender" value="other" required />Other
-      <br /><br />
-      <label for="course">Course:</label>
-      <select>
-        <option value="">--Select Course--</option>
-        <option value="btech">B-Tech</option>
-        <option value="bca">BCA</option>
-        <option value="mtech">M-Tech</option>
-        <option value="mca">MCA</option>
-      </select>
-      <br /><br />
-      <label for="contact">Contact No.:</label>
-      <input
-        type="tel"
-        name="contact"
-        placeholder="Enter phone number"
-        required
-      />
-      <br /><br />
-      <label for="address">Address</label>
-      <br />
-      <textarea
-        name="address"
-        placeholder="Enter your address"
-        rows="3"
-        cols="30"
-      ></textarea>
-      <br /><br />
-      <input type="submit" value="Register" />
-      <input type="reset" value="Clear" />
-    </form>
-    <br /><br />
-    <hr />
-    <center>&copy; 2026 Student Registration Portal</center>
-    <footer>
-      <h1>Name: Prakhar Singh</h1>
-      <h1>Admission No.: 2026B15310387</h1>
-    </footer>
+    <header class="site-header">
+      <h1>ShopEasy</h1>
+    </header>
+    <main class="container">
+      <section class="product-card">
+        <img
+          class="product-image"
+          src="https://images.unsplash.com/photo-1627913363993-95b23378265e?q=80&w=1480&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          alt="Product"
+        />
+        <h2 class="product-title">Classic Cotton T-Shirt</h2>
+        <p class="product-desc">
+          Soft, breathable cotton. Regular fit. Available in multiple colors.
+        </p>
+        <div class="price-row">
+          <span class="price">₹799</span>
+          <span class="old-price">₹1,199</span>
+        </div>
+        <button class="add-cart">Add to Cart</button>
+      </section>
+    </main>
   </body>
 </html>
+<h1>
+  Prakhar Singh
+  <br />
+  2026B15310387
+</h1>
